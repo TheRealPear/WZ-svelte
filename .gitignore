@@ -1,17 +1,22 @@
-node_modules
+node_modules/
+.npm
 
 # Output
 .output
-.vercel
-.netlify
 .wrangler
+.cloudflare
 .idea
 /.svelte-kit
 /build
 
 # OS
 .DS_Store
+__MACOSX/
+*~
+.directory
+[Dd]esktop.ini
 Thumbs.db
+*.lnk
 
 # Env
 .env
