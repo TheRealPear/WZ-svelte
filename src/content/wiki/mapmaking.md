@@ -12,8 +12,12 @@ Maps built for Warzone can be either be compatible with Minecraft 1.8 or more re
 
 PGM expects a map to have a `map.xml` file, which contain instructions on how a typical match should look when running a particular map on the server. This includes the gamemode, teams, kits, objectives, filters, kill rewards, and more.
 
-Text editors, such as Notepad++, Visual Studio Code, and Sublime are good choices for working with XML files.
+Text editors, such as Notepad++, Visual Studio Code, and Sublime are good choices for working with XML files. Windows users should avoid using the built-in Notepad program.
 
 ## Local Server Hosting
 
 To build a map for Warzone, we recommend learning how to set up a Minecraft server with PGM. This will allow you to practice creating PGM XMLs and test your map at the same time. A guide has been created over at [PGM Documentation](https://pgm.dev/docs/guides/preparing/local-server-setup).
+
+## Map Submission
+
+Coming soon.
