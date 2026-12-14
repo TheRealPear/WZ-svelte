@@ -1,4 +1,4 @@
-import retiredRaw from '#lib/retired.json';
+import retiredRaw from '/src/content/retired.json';
 import { loadCachedWarzoneJson, loadFromCache, setPublicCacheHeaders } from '#lib/server/warzone-api.js';
 import type { PageServerLoad } from './$types';
 
