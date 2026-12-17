@@ -41,7 +41,7 @@
         </div>
         <!-- Right cell -->
         <div class="text-right space-y-1">
-          <p class="inline-flex items-center text-2xl text-neutral-content gap-1">
+          <p class="inline-flex items-center text-2xl font-semibold gap-1">
             <Clock class="size-6 leading-none" />
             {formatMatchTime(getElapsedMatchTime(match))}
           </p>
