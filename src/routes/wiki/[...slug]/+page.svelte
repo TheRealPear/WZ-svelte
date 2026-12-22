@@ -14,7 +14,7 @@
 
     // Find current page index in the sorted sidebar list
     const currentIndex = $derived(
-      data.pages.findIndex((p) => p.slug === currentSlug)
+      data.pages.findIndex((p: { slug: string }) => p.slug === currentSlug)
     );
 
     const prevPage = $derived(currentIndex > 0 ? data.pages[currentIndex - 1] : null);
@@ -38,18 +38,18 @@
   <div class="mt-6 divider"></div>
   <nav aria-label="Wiki pagination" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
     {#if prevPage}
-      <a href={prevPage.slug ? `/wiki/${prevPage.slug}` : '/wiki'} class="btn btn-outline h-auto py-3 px-4 flex flex-col items-start text-left gap-1">
-        <span class="text-xs opacity-80 font-normal">← Previous</span>
-        <span class="text-sm font-semibold">{prevPage.title}</span>
+      <a href={prevPage.slug ? `/wiki/${prevPage.slug}` : '/wiki'} class="btn btn-soft h-auto py-3 px-4 flex flex-col items-start text-left gap-1">
+        <span class="text-xs opacity-80">&larr; Previous</span>
+        <span class="text-sm font-bold">{prevPage.title}</span>
       </a>
     {:else}
       <div></div>
     {/if}
 
     {#if nextPage}
-      <a href={nextPage.slug ? `/wiki/${nextPage.slug}` : '/wiki'} class="btn btn-outline h-auto py-3 px-4 flex flex-col items-end text-right gap-1 sm:col-start-2">
-        <span class="text-xs opacity-80 font-normal">Next →</span>
-        <span class="text-sm font-semibold">{nextPage.title}</span>
+      <a href={nextPage.slug ? `/wiki/${nextPage.slug}` : '/wiki'} class="btn btn-soft h-auto py-3 px-4 flex flex-col items-end text-right gap-1 sm:col-start-2">
+        <span class="text-xs opacity-80">Next &rarr;</span>
+        <span class="text-sm font-bold">{nextPage.title}</span>
       </a>
     {/if}
   </nav>

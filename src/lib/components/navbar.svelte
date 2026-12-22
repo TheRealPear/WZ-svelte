@@ -13,7 +13,13 @@
       </div>
       <ul role="list" class="menu menu-md dropdown-content bg-base-300 rounded-box z-1 mt-3 w-52 p-2 shadow">
         {#each navigation as route}
-          <li><a href="{route.href}"><svelte:component this={route.icon}/>{route.label}</a></li>
+          {@const Icon = route.icon}
+          <li>
+            <a href={route.href}>
+              <Icon />
+              {route.label}
+            </a>
+          </li>
         {/each}
       </ul>
     </div>
@@ -27,7 +33,13 @@
   <div class="navbar-center hidden lg:flex">
     <ul class="menu menu-horizontal px-1">
       {#each navigation as route}
-        <li><a href="{route.href}"><svelte:component this={route.icon}/>{route.label}</a></li>
+        {@const Icon = route.icon}
+        <li>
+          <a href={route.href}>
+            <Icon />
+            {route.label}
+          </a>
+        </li>
       {/each}
     </ul>
   </div>

@@ -5,15 +5,17 @@
   const DEFAULT_DESCRIPTION =
     'Warzone offers objective-based Minecraft PvP with a huge map pool, dynamic gameplay, and a long-running community.';
 
-  export let title: string | null | undefined = undefined;
-  export let description: string | null | undefined = undefined;
+  let { title = undefined, description = undefined }: {
+    title?: string | null;
+    description?: string | null;
+  } = $props();
 
-  $: pageName = title?.trim() ?? '';
-  $: resolvedDescription = description?.trim() || DEFAULT_DESCRIPTION;
-  $: isHome = page.url.pathname === '/';
-  $: fullTitle = isHome || !pageName ? config.NAME : `${pageName} - ${config.NAME}`;
-  $: canonicalUrl = `${page.url.origin}${page.url.pathname}`;
-  $: pageImage = `${page.url.origin}/img/social-icon.png`;
+  const pageName = $derived(title?.trim() ?? '');
+  const resolvedDescription = $derived(description?.trim() || DEFAULT_DESCRIPTION);
+  const isHome = $derived(page.url.pathname === '/');
+  const fullTitle = $derived(isHome || !pageName ? config.NAME : `${pageName} - ${config.NAME}`);
+  const canonicalUrl = $derived(`${page.url.origin}${page.url.pathname}`);
+  const pageImage = $derived(`${page.url.origin}/img/social-icon.png`);
 </script>
 
 <svelte:head>

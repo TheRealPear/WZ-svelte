@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { PageData } from './$types';
+  import type { PageProps } from './$types';
   import Metadata from '#lib/components/Metadata.svelte';
 
   interface Rank {
@@ -15,11 +15,11 @@
     name: string;
   }
 
-  export let data: PageData;
+  let { data }: PageProps = $props();
 
-  const staffRanks = (data.staffRanks ?? []) as Rank[];
-  const staffPlayers = (data.staffPlayers ?? {}) as Record<string, Player[]>;
-  const error = data.error;
+  const staffRanks = $derived((data.staffRanks ?? [])) as Rank[];
+  const staffPlayers = $derived((data.staffPlayers ?? {})) as Record<string, Player[]>;
+  const error = $derived(data.error);
 </script>
 
 <Metadata title="Staff" description="Meet the dedicated people who guide, support, and keep Warzone thriving." />

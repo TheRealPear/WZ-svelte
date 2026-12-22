@@ -1,23 +1,23 @@
 <script lang="ts">
-    import type { PageData } from './$types';
+    import type { PageProps } from './$types';
     import Metadata from '#lib/components/Metadata.svelte';
     import { displayGamemode, formatMatchTime } from '#lib/scripts/pgm.js';
-    export let data: PageData;
+    let { data }: PageProps = $props();
 
-    const map = (data.map ?? {}) as any;
-    const records = map.records ?? {};
+    const map = $derived((data.map ?? {}) as any);
+    const records = $derived(map.records ?? {});
 
     // Map details
-    const mapName = map.name ?? 'Unknown';
-    const gameType = displayGamemode[map.gamemodes[0] as keyof typeof displayGamemode]?.long ?? 'Unknown';
-    const mostRecentMatch = map.lastMatchId ?? null;
-    const highestKillstreak = records.highestKillstreak ?? null;
-    const longestProjectileKill = records.longestProjectileKill ?? null;
-    const fastestWoolCapture = records.fastestWoolCapture ?? null;
-    const fastestFlagCapture = records.fastestFlagCapture ?? null;
-    const fastestFirstBlood = records.fastestFirstBlood ?? null;
-    const mostKills = records.killsInMatch ?? null;
-    const mostDeaths = records.deathsInMatch ?? null;
+    const mapName = $derived(map.name ?? 'Unknown');
+    const gameType = $derived(displayGamemode[map.gamemodes[0] as keyof typeof displayGamemode]?.long ?? 'Unknown');
+    const mostRecentMatch = $derived(map.lastMatchId ?? null);
+    const highestKillstreak = $derived(records.highestKillstreak ?? null);
+    const longestProjectileKill = $derived(records.longestProjectileKill ?? null);
+    const fastestWoolCapture = $derived(records.fastestWoolCapture ?? null);
+    const fastestFlagCapture = $derived(records.fastestFlagCapture ?? null);
+    const fastestFirstBlood = $derived(records.fastestFirstBlood ?? null);
+    const mostKills = $derived(records.killsInMatch ?? null);
+    const mostDeaths = $derived(records.deathsInMatch ?? null);
 </script>
 
 <Metadata title={mapName}/>

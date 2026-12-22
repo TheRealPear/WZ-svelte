@@ -1,5 +1,6 @@
 <script lang="ts">
   import type { PageData } from './$types';
+  import type { PageProps } from './$types';
   import Metadata from '#lib/components/Metadata.svelte';
 
   interface LeaderboardEntry {
@@ -8,10 +9,12 @@
     score: number;
   }
 
-  export let data: PageData;
+  let { data }: PageProps = $props();
 
-  const leaderboardData = (data.leaderboard ?? []) as LeaderboardEntry[];
-  const error = data.error;
+  const leaderboardData = $derived(
+    (data.leaderboard ?? []) as LeaderboardEntry[]
+  );
+  const error = $derived(data.error);
 </script>
 
 <Metadata title="Leaderboard" description="The highest ranked players on Warzone." />

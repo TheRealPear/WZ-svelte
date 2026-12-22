@@ -5,26 +5,32 @@
   import MapCard from '#lib/components/MapCard.svelte';
 
   interface MapEntry {
-    id: string;
+    _id: string;
     name: string;
     imageUrl: string;
   }
 
-  export let data: PageData;
+  let { data }: { data: PageData } = $props();
 
   const BATCH_SIZE = 15;
-  const mapData = (data.maps ?? []) as MapEntry[];
-  let visibleMaps: MapEntry[] = mapData.slice(0, BATCH_SIZE);
-  const error = data.error;
+  const mapData = $derived((data.maps ?? []) as MapEntry[]);
+  const error = $derived(data.error);
 
-  function progressivelyRender(data: MapEntry[]) {
+  let visibleMaps = $state<MapEntry[]>(mapData.slice(0, BATCH_SIZE));
+
+  // Reset rendering if navigation replaces load data.
+  $effect(() => {
+    visibleMaps = mapData.slice(0, BATCH_SIZE);
+  });
+
+  function progressivelyRender(maps: MapEntry[]) {
     let index = visibleMaps.length;
 
     function addBatch() {
-      visibleMaps = [...visibleMaps, ...data.slice(index, index + BATCH_SIZE)];
+      visibleMaps = [...visibleMaps, ...maps.slice(index, index + BATCH_SIZE)];
       index += BATCH_SIZE;
 
-      if (index < data.length) {
+      if (index < maps.length) {
         requestAnimationFrame(addBatch);
       }
     }

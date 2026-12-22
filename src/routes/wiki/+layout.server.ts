@@ -1,4 +1,4 @@
-import { getAllWikiPages } from '#lib/wiki';
+import { getAllWikiPages } from '#lib/wiki.ts';
 
 export function load() {
   return {

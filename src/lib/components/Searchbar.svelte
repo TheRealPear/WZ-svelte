@@ -1,7 +1,7 @@
 <script lang="ts">
-  let search = '';
+  let search = $state('');
   let dialogElement: HTMLDialogElement;
-  let showError = false;
+  let showError = $state(false);
 
   const handleSearch = async (event: SubmitEvent) => {
     event.preventDefault();

@@ -2,7 +2,7 @@
 title: Privacy Policy
 description: We are committed to protecting the privacy of our players. By using Warzone services, information may be collected and/or stored in numerous ways.
 order: 2
-updated: 2022-07-23
+updated: 2027-01-01
 ---
 
 We are committed to protecting the privacy of our players. By using Warzone ("we", "our", or "us") services, information may be collected and/or stored in numerous ways. This Privacy Policy explains what information we collect when to connect to our Minecraft network (`play.warzone.network`, `play.warz.one`), visit our website (`warzone.network`), use our online store, or join our Discord community.

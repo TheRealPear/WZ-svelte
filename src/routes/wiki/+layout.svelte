@@ -34,10 +34,10 @@
       <ul class="menu w-full p-0 gap-1">
         <li class="menu-title">Wiki Menu</li>
         {#each data.pages as wikiPage}
-          {@const href = wikiPage.slug ? `/wiki/${wikiPage.slug}` : '/wiki'}
-          {@const isActive = page.url.pathname === href}
+          {const href = $derived(wikiPage.slug ? `/wiki/${wikiPage.slug}` : '/wiki')}
+          {const isActive = $derived(page.url.pathname === href)}
           <li>
-            <a {href} class:menu-active={isActive} onclick={() => (drawerOpen = false)}>
+            <a {href} class={{ 'menu-active': isActive }} onclick={() => (drawerOpen = false)}>
               {wikiPage.title}
             </a>
           </li>

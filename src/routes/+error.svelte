@@ -4,10 +4,12 @@
   import ArrowLeft from 'virtual:icons/heroicons/arrow-left';
   import Home from 'virtual:icons/heroicons/home';
 
-  $: pageTitle = `Error ${page.status}`;
-  $: pageDescription = page.error?.message || 'An unknown error occurred';
+  const pageTitle = $derived(`Error ${page.status}`);
+  const pageDescription = $derived(
+    page.error?.message || 'An unknown error occurred'
+  );
 
-  function goBack() {
+  const goBack = () => {
     history.back();
   }
 </script>

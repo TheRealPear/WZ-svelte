@@ -1,15 +1,15 @@
 <script lang="ts">
-  import type { PageData } from './$types';
+  import type { PageProps } from './$types';
   import Metadata from '#lib/components/Metadata.svelte';
   import { displayGamemode, getElapsedMatchTime, formatMatchTime } from '#lib/scripts/pgm.js';
   import Clock from 'virtual:icons/heroicons/clock';
-  export let data: PageData;
+  let { data }: PageProps = $props();
 
-  const match = (data.match ?? {}) as any;
+  const match = $derived((data.match ?? {}) as any);
 
   // Map name and gamemode
-  const mapName = match.level.name ?? 'Unknown';
-  const gameType = displayGamemode[match.level.gamemodes[0] as keyof typeof displayGamemode]?.long ?? 'Unknown';
+  const mapName = $derived(match.level.name ?? 'Unknown');
+  const gameType = $derived(displayGamemode[match.level.gamemodes[0] as keyof typeof displayGamemode]?.long ?? 'Unknown');
 
   // Format match date for display
   var dateOptions = {
@@ -19,8 +19,8 @@
     hour: 'numeric',
     minute: 'numeric'
   };
-  const matchDate = new Date(match.loadedAt).toLocaleDateString('en-US', dateOptions as any) ?? 'Unknown';
-  const participants = Object.values(match.participants) as any[];
+  const matchDate = $derived(new Date(match.loadedAt).toLocaleDateString('en-US', dateOptions as any) ?? 'Unknown');
+  const participants = $derived(Object.values(match.participants)) as any[];
   const pageDescription =
     mapName === 'Unknown'
       ? 'View Warzone match results.'

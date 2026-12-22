@@ -2,11 +2,11 @@
   import FeatureGrid from "#lib/components/FeatureGrid.svelte";
   import Metadata from '#lib/components/Metadata.svelte';
 
-  async function copyButton(e: MouseEvent) {
-    const btn = e.currentTarget;
+  async function copyAddress(event: MouseEvent) {
+    const btn = event.currentTarget as HTMLButtonElement;
     const tooltip = btn.closest('.tooltip') || btn;
     const orig = tooltip.getAttribute('data-tip') ?? 'Click to copy';
-    const text = btn.textContent.trim();
+    const text = btn.textContent?.trim() ?? '';
 
     try {
       await navigator.clipboard.writeText(text);
@@ -43,7 +43,7 @@
       </span>
     </span>
     <div class="tooltip tooltip-bottom" data-tip="Click to copy">
-      <button class="btn btn-primary" on:click={copyButton}>play.warzone.network</button>
+      <button class="btn btn-primary" onclick={copyAddress}>play.warzone.network</button>
     </div>
   </div>
 </header>
@@ -65,10 +65,10 @@
       <p>Warzone is open to all Minecraft: Java Edition players from version 1.7 up to the latest release. Bedrock Edition players can join too, with limited support available through the Minehut proxy.</p>
       <div class="mt-4 flex flex-col md:flex-row gap-4 items-center justify-center">
         <div class="tooltip tooltip-bottom" data-tip="Click to copy">
-          <button class="btn btn-primary" on:click={copyButton}>play.warzone.network</button>
+          <button class="btn btn-primary" onclick={copyAddress}>play.warzone.network</button>
         </div>
         <div class="tooltip tooltip-bottom" data-tip="Click to copy">
-          <button class="btn btn-secondary" on:click={copyButton}>warzone.bedrock.minehut.gg</button>
+          <button class="btn btn-secondary" onclick={copyAddress}>warzone.bedrock.minehut.gg</button>
         </div>
       </div>
       <p>If you are not able to play right now, you can join us on <a href="https://warz.one/discord">Discord</a> to stay in touch.</p>

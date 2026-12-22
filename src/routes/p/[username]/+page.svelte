@@ -1,29 +1,29 @@
 <script lang="ts">
-  import type { PageData } from './$types';
+  import type { PageProps } from './$types';
+  let { data }: PageProps = $props();
+
   import { page } from '$app/state';
   import Metadata from '#lib/components/Metadata.svelte';
   import { formatDate, formatDateSimplified, formatHours } from '#lib/scripts/date.js';
   import { calculateLevel, formatXPProgress } from '#lib/scripts/pgm.js';
   import Trophy from 'virtual:icons/heroicons/trophy';
 
-  export let data: PageData;
+  const player = $derived((data.player ?? {}) as any);
+  const id = $derived((player._id as string) ?? ''); // UUID for Minotar
+  const name = $derived((player.name as string) ?? 'Unknown');
+  const firstJoinMs = $derived((player.firstJoinedAt as number) ?? 1419033600000);
+  const lastJoinMs = $derived((player.lastJoinedAt as number) ?? 1419033600000);
+  const stats = $derived((player.stats ?? {}) as Record<string, any>);
+  const exp = $derived((stats.xp ?? 0) as number);
+  const playTime = $derived((stats.gamePlaytime ?? 0) as number);
+  const kills = $derived((stats.kills ?? 0) as number);
+  const deaths = $derived((stats.deaths ?? 0) as number);
+  const wins = $derived((stats.wins ?? 0) as number);
+  const losses = $derived((stats.losses ?? 0) as number);
+  const ties = $derived((stats.ties ?? 0) as number);
+  const matches = $derived((stats.matches ?? 0) as number);
 
-  const player = (data.player ?? {}) as any;
-  const id = (player._id as string) ?? ''; // UUID for Minotar
-  const name = (player.name as string) ?? 'Unknown';
-  const firstJoinMs = (player.firstJoinedAt as number) ?? 1419033600000;
-  const lastJoinMs = (player.lastJoinedAt as number) ?? 1419033600000;
-  const stats = (player.stats ?? {}) as Record<string, any>;
-  const exp = (stats.xp ?? 0) as number;
-  const playTime = (stats.gamePlaytime ?? 0) as number;
-  const kills = (stats.kills ?? 0) as number;
-  const deaths = (stats.deaths ?? 0) as number;
-  const wins = (stats.wins ?? 0) as number;
-  const losses = (stats.losses ?? 0) as number;
-  const ties = (stats.ties ?? 0) as number;
-  const matches = (stats.matches ?? 0) as number;
-
-  const resolvedRanks = (data.resolvedRanks ?? []) as {
+  const resolvedRanks = $derived((data.resolvedRanks ?? [])) as {
     name: string;
     priority: number;
     color?: string;
@@ -31,11 +31,11 @@
 
   // Metadata
   const pageDescription =
-    name === 'Unknown'
+    player === 'Unknown'
       ? 'View a Warzone player profile, including activity, stats, ranks, and achievements.'
-      : `View the Warzone profile for ${name}, including activity, stats, ranks, and achievements.`;
+      : `View the Warzone profile for ${player}, including activity, stats, ranks, and achievements.`;
 
-  $: embedUrl = `${page.url.origin}${page.url.pathname}/embed`;
+  const embedUrl = `${page.url.origin}${page.url.pathname}/embed`;
 
   // Achievements handling
   type AchievementItem = {
@@ -48,7 +48,7 @@
   };
 
   // List of all achievements
-  const achievements = (data.achievements ?? []) as AchievementItem[];
+  const achievements = $derived((data.achievements ?? [])) as AchievementItem[];
 
 </script>
 
