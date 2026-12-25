@@ -75,11 +75,11 @@ Warzone staff do not conduct screenshares simply at a player's request. However,
 
 The following is a list of trusted software that may be used in a screenshare.
 
-* **Paladin** - Investigate the Minecraft Java client _(link unavailable)_
-* **Avenge** - Investigate the Minecraft Java client _(link unavailable)_
-* **Echo** - Investigate the Minecraft Java client _(link unavailable)_
-* **Safeshare** - Variety of bundled utilities designed to investigate program activity and the Minecraft Java client _(link unavailable)_
-* **AnyDesk** - Provide remote desktop access to staff during screenshare [(Download AnyDesk)](https://anydesk.com/en/downloads/)
+- **Paladin** - Investigate the Minecraft Java client _(link unavailable)_
+- **Avenge** - Investigate the Minecraft Java client _(link unavailable)_
+- **Echo** - Investigate the Minecraft Java client _(link unavailable)_
+- **Safeshare** - Variety of bundled utilities designed to investigate program activity and the Minecraft Java client _(link unavailable)_
+- **AnyDesk** - Provide remote desktop access to staff during screenshare [(Download AnyDesk)](https://anydesk.com/en/downloads/)
 
 ## Abuse
 

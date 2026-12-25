@@ -49,7 +49,7 @@ These rules are subject to change at any time, with or without notice. It is you
 1. Please keep all channels on topic. Be sure to check the pinned messages in each channel you use.
 2. You must maintain an appropriate Discord profile. This includes, but is not limited to: usernames, nicknames, profile pictures, banners, and "About Me" content.
 3. Using your Discord profile to advertise, link, or otherwise refer to competitor Minecraft or Discord servers is not allowed.
-    * Linking social media accounts in your Discord profile is allowed and is not considered advertising.
+    - Linking social media accounts in your Discord profile is allowed and is not considered advertising.
 4. The use of voice changers and soundboards is not allowed. Additionally, turn on push to talk when necessary for consideration of other players.
 
 ## Forums

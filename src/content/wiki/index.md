@@ -13,8 +13,8 @@ You can navigate between pages with the sidebar to the left. If you are viewing 
 
 This wiki is a collaborative effort, and everyone is encouraged to keep it accurate and up to date.
 
-* Create a GitHub account, if you do not have one
-* Navigate to https://github.com/Warzone/website/
-* Fork the repository
-* Create a new branch with your copy of the website.
-* Navigate to `/src/content/wiki` and edit any of the files.-->
+- Create a GitHub account, if you do not have one
+- Navigate to https://github.com/Warzone/website/
+- Fork the repository
+- Create a new branch with your copy of the website.
+- Navigate to `/src/content/wiki` and edit any of the files.-->
