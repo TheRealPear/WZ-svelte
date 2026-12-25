@@ -1,18 +1,18 @@
 <script lang="ts">
-  import type { PageData } from './$types';
+  import type { PageProps } from './$types';
   import Metadata from '#lib/components/Metadata.svelte';
 
   function normalizeRoles(role: string | string[]): string[] {
     return Array.isArray(role) ? role : [role];
   }
 
-  export let data: PageData;
+  let { data }: PageProps = $props();
 
-  const retired = (data.retired ?? []).map(entry => ({
+  const retired = $derived((data.retired ?? []).map(entry => ({
     ...entry,
     roles: entry.roles ?? normalizeRoles(entry.role)
-  }));
-  const error = data.error;
+  })));
+  const error = $derived(data.error);
 </script>
 
 <Metadata title="Retired Staff" description="Honoring the people whose efforts laid the foundation for Warzone." />

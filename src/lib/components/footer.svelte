@@ -34,7 +34,7 @@
   }
 </style>
 
-<footer class="footer flex w-full flex-col bg-base-300 p-5 gap-y-4 sm:flex-row sm:items-center">
+<footer class="footer flex w-full flex-col bg-base-300 p-5 gap-y-4 sm:flex-row sm:items-center print:hidden">
   <aside class="!flex w-full items-center !justify-center gap-2 sm:w-auto sm:flex-none sm:!justify-start">
     <img id="hoverme" src="/img/warzone.svg" width="32" height="32" alt="" class="shrink-0" />
     <p class="font-semibold text-xl">{config.NAME}</p>
@@ -43,9 +43,9 @@
     <a class="link link-hover whitespace-nowrap" href="/">Home</a>
     <a class="link link-hover whitespace-nowrap" href="/leaderboard">Leaderboard</a>
     <a class="link link-hover whitespace-nowrap" href="/staff">Staff</a>
+    <a class="link link-hover whitespace-nowrap" href="/wiki">Wiki</a>
     <a class="link link-hover whitespace-nowrap" href="/rules">Server Rules</a>
     <a class="link link-hover whitespace-nowrap" href="/privacy">Privacy Policy</a>
-    <a class="link link-hover whitespace-nowrap" href="/screenshare">Screenshare Policy</a>
   </nav>
   <aside class="flex w-full items-center justify-center gap-4 sm:w-auto sm:flex-none sm:justify-end">
     <a class="link link-hover" title="Discord" target="_blank" href="https://warz.one/discord"><Discord class="size-5"/></a>

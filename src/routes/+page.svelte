@@ -2,11 +2,11 @@
   import FeatureGrid from "#lib/components/FeatureGrid.svelte";
   import Metadata from '#lib/components/Metadata.svelte';
 
-  async function copyButton(e: MouseEvent) {
-    const btn = e.currentTarget;
+  async function copyAddress(event: MouseEvent) {
+    const btn = event.currentTarget as HTMLButtonElement;
     const tooltip = btn.closest('.tooltip') || btn;
     const orig = tooltip.getAttribute('data-tip') ?? 'Click to copy';
-    const text = btn.textContent.trim();
+    const text = btn.textContent?.trim() ?? '';
 
     try {
       await navigator.clipboard.writeText(text);
@@ -43,7 +43,7 @@
       </span>
     </span>
     <div class="tooltip tooltip-bottom" data-tip="Click to copy">
-      <button class="btn btn-primary" on:click={copyButton}>play.warzone.network</button>
+      <button class="btn btn-primary" onclick={copyAddress}>play.warzone.network</button>
     </div>
   </div>
 </header>
@@ -52,7 +52,7 @@
   <div class="prose max-w-none text-center [&_h1]:my-3 [&_h2]:my-3">
     <section>
       <h2 class="text-3xl font-extrabold">Our Story</h2>
-      <p>Warzone was founded on December 20, 2014, by Luuke, just a month after launching Minehut. Created as a team-oriented PvP server, it quickly became a home for both casual players and competitive communities. We are proud to remain one of the oldest independent Minehut communities.</p>
+      <p>Warzone was founded on December 20, 2014, by Luuke, just a month after Minehut's launch. Created as a team-oriented PvP server, it quickly became a home for both casual players and competitive communities. We are proud to remain one of the oldest independent Minehut communities. <a href="/wiki/history" class="link link-primary">Explore our history &rarr;</a></p>
       <p>Warzone offers a constantly evolving library of more than a thousand maps across ten gamemodes. With a dynamic map pool and voting system, every match adapts to player activity, keeping gameplay fresh, balanced, and exciting.</p>
     </section>
     <section>
@@ -65,10 +65,10 @@
       <p>Warzone is open to all Minecraft: Java Edition players from version 1.7 up to the latest release. Bedrock Edition players can join too, with limited support available through the Minehut proxy.</p>
       <div class="mt-4 flex flex-col md:flex-row gap-4 items-center justify-center">
         <div class="tooltip tooltip-bottom" data-tip="Click to copy">
-          <button class="btn btn-primary" on:click={copyButton}>play.warzone.network</button>
+          <button class="btn btn-primary" onclick={copyAddress}>play.warzone.network</button>
         </div>
         <div class="tooltip tooltip-bottom" data-tip="Click to copy">
-          <button class="btn btn-secondary" on:click={copyButton}>warzone.bedrock.minehut.gg</button>
+          <button class="btn btn-secondary" onclick={copyAddress}>warzone.bedrock.minehut.gg</button>
         </div>
       </div>
       <p>If you are not able to play right now, you can join us on <a href="https://warz.one/discord">Discord</a> to stay in touch.</p>
