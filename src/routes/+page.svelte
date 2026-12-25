@@ -52,7 +52,7 @@
   <div class="prose max-w-none text-center [&_h1]:my-3 [&_h2]:my-3">
     <section>
       <h2 class="text-3xl font-extrabold">Our Story</h2>
-      <p>Warzone was founded on December 20, 2014, by Luuke, just a month after launching Minehut. Created as a team-oriented PvP server, it quickly became a home for both casual players and competitive communities. We are proud to remain one of the oldest independent Minehut communities.</p>
+      <p>Warzone was founded on December 20, 2014, by Luuke, just a month after Minehut's launch. Created as a team-oriented PvP server, it quickly became a home for both casual players and competitive communities. We are proud to remain one of the oldest independent Minehut communities. <a href="/wiki/history" class="link link-primary">Explore our history &rarr;</a></p>
       <p>Warzone offers a constantly evolving library of more than a thousand maps across ten gamemodes. With a dynamic map pool and voting system, every match adapts to player activity, keeping gameplay fresh, balanced, and exciting.</p>
     </section>
     <section>

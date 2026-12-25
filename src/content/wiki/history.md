@@ -6,7 +6,7 @@ updated: 2026-12-22
 
 Warzone was founded by [Luuke](/p/Luuke) (also known as Luke Chatton) on December 20, 2014, just one month after launching Minehut. It drew inspiration from the now-defunct Overcast Network (OCN) and Avicus Network. Initially, Warzone used [CardinalPGM](https://github.com/WarzoneMC/LegacyWZ), a community recreation of OCN's proprietary "Project Ares" PGM plugin. Unlike its contemporaries, Warzone only offered the "Destroy the Wool" gamemode. Additionally, it used a standard kit system with various special abilities rather than allowing custom kits for individual maps. Players could purchase these kits using in-game currency earned by participating in matches.
 
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-1">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-1 print:hidden">
   <div><iframe class="w-full aspect-video" src="https://www.youtube-nocookie.com/embed/FNeGMOwtQRw?rel=0&iv_load_policy=3" title="YouTube video player 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media;gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
   <div><iframe class="w-full aspect-video" src="https://www.youtube-nocookie.com/embed/MSxfxpk9BXw?rel=0&iv_load_policy=3" title="YouTube video player 2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media;gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
   <div><iframe class="w-full aspect-video" src="https://www.youtube-nocookie.com/embed/ywQzQjkALOs?rel=0&iv_load_policy=3" title="YouTube video player 3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media;gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
@@ -17,7 +17,7 @@ _Note: unfortunately, information covering early Minehut and Warzone history is 
 
 By mid-2015, Minehut had temporarily shut down while Warzone transitioned to a standalone server. During this period, the server went through several rebrands, such as Stormnet, MCWars, a three-server split into Valor/Havoc/Infected, and TeamGG, before eventually returning to the Warzone name and reuniting with Minehut. Valor was the mainstream server that had Destroy the Wool and the newly-implemented Capture the Wool maps, while Havoc consisted of Elimination (now Team Deathmatch) and Infection maps.
 
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-1">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-1 print:hidden">
   <div><iframe class="w-full aspect-video" src="https://www.youtube-nocookie.com/embed/lkOHw0wgNk8?rel=0&iv_load_policy=3" title="YouTube video player 5" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write;encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
   <div><iframe class="w-full aspect-video" src="https://www.youtube-nocookie.com/embed/ITWVpM7XGi4?rel=0&iv_load_policy=3" title="YouTube video player 6" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write;encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 </div>

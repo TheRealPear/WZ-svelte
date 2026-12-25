@@ -35,6 +35,7 @@
 </article>
 
 {#if prevPage || nextPage}
+<div class="print:hidden">
   <div class="mt-6 divider"></div>
   <nav aria-label="Wiki pagination" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
     {#if prevPage}
@@ -53,4 +54,5 @@
       </a>
     {/if}
   </nav>
+</div>
 {/if}
